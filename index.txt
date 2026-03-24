@@ -1,0 +1,56 @@
+
+Cargando app...
+CONTROL DIARIO
+VENTAS
+Dashboard operativo
+PAÍS ACTIVO
+🇨🇴
+COL
+🇬🇹
+GUA
+MENÚ
+
+Nuevo reporte
+
+Resultados
+CONFIGURACIÓN
+
+Productos
+—
+Nuevo reporte
+
+Colombia
+—
+1
+Fecha del reporte
+FECHA
+2
+Excel de Shopify
+Columnas: Nombre producto · Pedidos · Unidades
+📊
+Subir Excel de Shopify
+.xlsx o .csv
+
+3
+Reportes Meta Ads
+Múltiples archivos (una por cuenta). Gasto: Importe gastado (COP). Se aplica 4×1000 automáticamente.
+📘
+Subir reportes de Meta
+Selecciona uno o varios .xlsx / .csv
+
+4
+Reportes TikTok Ads
+Múltiples archivos (uno por perfil). Soporta columnas Cost (inglés) y Coste (español).
+🎵
+Subir reportes de TikTok
+Selecciona uno o varios .xlsx / .csv
+
+5
+Pauta por producto — revisión y ajuste manual
+Los valores se llenan automáticamente desde los archivos. Corrígelos si es necesario.
+
+
+Completa los 5 pasos y calcula
+
+
+Calcular resultados
